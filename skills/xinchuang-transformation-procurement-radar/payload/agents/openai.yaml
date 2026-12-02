@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "信创改造招投标商机雷达"
+display_name_en: "Xinchuang Transformation Opportunity Radar"
+short_description: "发现信创改造商机并核验基础替代、应用迁移、兼容测试与实施范围"
+description: "查询信创改造、国产化适配、系统迁移及自主可控替代公告；默认全国近30天第1页、每页10条，分析默认近6个月且最多5页样本。"
+default_prompt: "使用 $xinchuang-transformation-procurement-radar 查找信创改造招投标线索，并按公告核验改造层级、适配迁移、测试验收和采购阶段。"
+examples_zh:
+  - "查全国近30天信创改造采购公告，先看第1页。"
+  - "查江苏信创项目，区分基础软硬件替代、应用适配迁移和兼容测试。"
+  - "分析近6个月信创改造招投标公告的地区分布，说明样本范围和限制。"
+examples_en:
+  - "Find nationwide Xinchuang transformation procurement notices from the past 30 days, starting with page one."
+  - "Find Xinchuang projects in Jiangsu, distinguishing foundational replacement, application migration, and compatibility testing."
+  - "Analyze the regional distribution of Xinchuang transformation tender notices over six months, stating sample limits."
+interface:
+  display_name: "信创改造招投标商机雷达"
+  short_description: "发现信创改造商机并核验基础替代、应用迁移、兼容测试与实施范围"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $xinchuang-transformation-procurement-radar 查找并核验信创改造招投标商机。"
